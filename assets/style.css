@@ -621,6 +621,6 @@ body::before { background: var(--navy); }
 .note-card > * { position: relative; z-index: 1; }
 .note-label { font-family: var(--font-latin); font-weight: 800; font-size: 1.1rem; letter-spacing: .04em; background: #fff; color: var(--ink); border-radius: 999px; padding: .2rem .9rem; width: fit-content; }
 .note-card h2 { font-size: var(--step-3); color: #fff; }
-.note-card p { color: rgba(255, 255, 255, .82); max-width: 36rem; }
+.note-card p { color: rgba(255, 255, 255, .82); }
 .note-go { display: inline-flex; gap: .5rem; align-items: center; font-weight: 700; background: var(--marker); color: var(--ink); border-radius: 999px; padding: .75rem 1.6rem; width: fit-content; margin-top: .4rem; }
 .note-go::after { content: "→"; font-family: var(--font-latin); }
