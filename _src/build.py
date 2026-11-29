@@ -22,7 +22,7 @@ NAV = [
     ("about", "about.html", "代表紹介"),
     ("faq", "faq.html", "よくある質問"),
 ]
-NOTE_URL = "#"  # noteのURLが決まったら差し替え
+NOTE_URL = "https://note.com/iszk_sndn"
 NOTE_LINK = f'<a href="{NOTE_URL}">記事（note）</a>' if NOTE_URL != "#" else ""  # 未設定の間はフッターに出さない
 
 LOGO = (

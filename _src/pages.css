@@ -281,3 +281,14 @@ body::before { background: var(--navy); }
 .site-header .btn.small { background: #fff; color: var(--navy); border-color: #fff; }
 .site-header .menu summary { color: #fff; border-color: rgba(255, 255, 255, .7); }
 .site-header .menu[open] summary { background: #fff; color: var(--navy); }
+
+/* note */
+.note-card { display: grid; gap: .9rem; padding: clamp(1.8rem, 5vw, 3.2rem); border-radius: 18px; background: var(--navy); color: #fff; text-decoration: none; position: relative; overflow: hidden; transition: transform .2s ease; }
+.note-card:hover { transform: translateY(-3px); }
+.note-card::after { content: ""; position: absolute; right: -4rem; top: -4rem; width: 16rem; height: 16rem; border-radius: 50%; background: var(--action); opacity: .35; }
+.note-card > * { position: relative; z-index: 1; }
+.note-label { font-family: var(--font-latin); font-weight: 800; font-size: 1.1rem; letter-spacing: .04em; background: #fff; color: var(--ink); border-radius: 999px; padding: .2rem .9rem; width: fit-content; }
+.note-card h2 { font-size: var(--step-3); color: #fff; }
+.note-card p { color: rgba(255, 255, 255, .82); max-width: 36rem; }
+.note-go { display: inline-flex; gap: .5rem; align-items: center; font-weight: 700; background: var(--marker); color: var(--ink); border-radius: 999px; padding: .75rem 1.6rem; width: fit-content; margin-top: .4rem; }
+.note-go::after { content: "→"; font-family: var(--font-latin); }
