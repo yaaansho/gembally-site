@@ -22,7 +22,7 @@ NAV = [
     ("about", "about.html", "代表紹介"),
     ("faq", "faq.html", "よくある質問"),
 ]
-NOTE_URL = "#"  # noteのURLが決まったら差し替え
+NOTE_URL = "https://note.com/iszk_sndn"
 NOTE_LINK = f'<a href="{NOTE_URL}">記事（note）</a>' if NOTE_URL != "#" else ""  # 未設定の間はフッターに出さない
 
 LOGO = (
@@ -62,12 +62,13 @@ def header(active):
 CTA = """<section class="cta-band">
   <div class="wrap">
     <div>
-      <h2>まずは60分、<span class="hl">話してみませんか。</span></h2>
-      <p>初回相談は無料です。無理な営業はしません。お互いの相性を確かめる時間として、気軽にご利用ください。</p>
+      <h2>まずは60分、<span class="hl">お気軽にご相談ください。</span></h2>
+      <p>無料相談は、新規事業のテーマと、お互いの相性を確かめる時間です。無理な営業はしません。</p>
+      <p>同時にご支援するのは最大2社まで。枠が埋まっている場合も、他の専門家をご紹介できます。</p>
     </div>
     <div class="actions">
-      <a class="btn" href="contact.html">無料初回相談を申し込む</a>
-      <a class="btn ghost" href="pricing.html">料金を見る</a>
+      <a class="btn" href="contact.html">無料相談を申し込む</a>
+      <a class="btn ghost" href="services.html">できることを見る</a>
     </div>
   </div>
 </section>"""
@@ -79,7 +80,7 @@ def footer():
   <div class="wrap">
     <div>
       <a class="wordmark" href="index.html" aria-label="Gembally トップへ">{LOGO.format(w=127, h=30)}</a>
-      <p style="margin-top:.6rem">現場を変える、ともに挑む。</p>
+      <p style="margin-top:.6rem">すべてのスモールビジネスに、新規事業を。</p>
     </div>
     <div class="cols">
       <nav class="col" aria-label="フッターメニュー">
@@ -89,7 +90,7 @@ def footer():
       </nav>
       <nav class="col" aria-label="お問い合わせ">
         <b>お問い合わせ</b>
-        <a href="contact.html">無料初回相談を申し込む</a>
+        <a href="contact.html">無料相談を申し込む</a>
         <a href="mailto:contact@gembally.com">contact@gembally.com</a>
       </nav>
       <nav class="col" aria-label="その他">
@@ -105,7 +106,7 @@ def footer():
 
 def page(name, meta, body):
     title = meta["title"]
-    full_title = f"{BRAND}｜現場を変える、ともに挑む。" if name == "index" else f"{title}｜{BRAND}"
+    full_title = f"{BRAND}｜すべてのスモールビジネスに、新規事業を。" if name == "index" else f"{title}｜{BRAND}"
     url = SITE if name == "index" else f"{SITE}{name}"
     desc = meta["description"]
     cta = "" if meta.get("cta") == "off" else CTA
