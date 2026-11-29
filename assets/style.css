@@ -590,7 +590,8 @@ h1, h2, h3, .pullquote { word-break: auto-phrase; }
 .cta-band .wrap { padding-block: 4.5rem; display: flex; flex-wrap: wrap; gap: 2rem 3rem; align-items: center; justify-content: space-between; }
 .cta-band h2 { font-size: var(--step-3); }
 .cta-band h2 .hl { background: linear-gradient(transparent 60%, color-mix(in srgb, var(--marker) 55%, transparent) 60%, color-mix(in srgb, var(--marker) 55%, transparent) 92%, transparent 92%); }
-.cta-band p { color: color-mix(in srgb, var(--band-ink) 80%, transparent); margin-top: .8rem; max-width: 30em; }
+.cta-band p { color: color-mix(in srgb, var(--band-ink) 80%, transparent); margin-top: .8rem; word-break: auto-phrase; }
+.cta-band p + p { margin-top: .2rem; }
 .cta-band .actions { display: flex; flex-wrap: wrap; gap: .8rem; }
 .cta-band .btn { background: var(--marker); border-color: var(--marker); color: #18213d; }
 .cta-band .btn.ghost { background: transparent; color: var(--band-ink); border-color: var(--band-ink); }
