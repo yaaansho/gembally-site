@@ -474,6 +474,7 @@ h1, h2, h3, .pullquote { word-break: auto-phrase; }
 .values { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; border-top: 2px solid var(--ink); counter-reset: v; }
 .values li { counter-increment: v; padding: 1.6rem 1.4rem 1.6rem 0; display: grid; gap: .5rem; align-content: start; border-bottom: 1px solid var(--line); }
 .values li + li { padding-left: 1.4rem; border-left: 1px solid var(--line); }
+.values.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .values h3 { font-size: var(--step-1); }
 .values h3 small { display: block; font-family: var(--font-latin); font-size: .75rem; font-weight: 700; letter-spacing: .14em; color: var(--action); text-transform: uppercase; margin-bottom: .3rem; }
 .values p { color: var(--muted); font-size: .95rem; }
