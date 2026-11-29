@@ -624,3 +624,13 @@ body::before { background: var(--navy); }
 .note-card p { color: rgba(255, 255, 255, .82); }
 .note-go { display: inline-flex; gap: .5rem; align-items: center; font-weight: 700; background: var(--marker); color: var(--ink); border-radius: 999px; padding: .75rem 1.6rem; width: fit-content; margin-top: .4rem; }
 .note-go::after { content: "→"; font-family: var(--font-latin); }
+
+/* Mission band (top) */
+.mission-band { background: var(--paper); text-align: center; }
+.mission-band .wrap { display: grid; justify-items: center; gap: 1.2rem; padding-block: 5rem 3rem; }
+.mission-text { font-weight: 800; font-size: clamp(1.35rem, 2.8vw, 2rem); line-height: 1.75; color: var(--ink); word-break: auto-phrase; text-wrap: balance; max-width: 60rem; }
+.mission-band + .note-section { border-top: 0; padding-top: 0; }
+@media (max-width: 720px) {
+  .mission-band .wrap { padding-block: 3.4rem 2.2rem; }
+  .mission-text br { display: none; }
+}
