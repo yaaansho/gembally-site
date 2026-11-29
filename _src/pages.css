@@ -148,7 +148,7 @@ h1, h2, h3, .pullquote { word-break: auto-phrase; }
 .values h3 small { display: block; font-family: var(--font-latin); font-size: .75rem; font-weight: 700; letter-spacing: .14em; color: var(--action); text-transform: uppercase; margin-bottom: .3rem; }
 .values p { color: var(--muted); font-size: .95rem; }
 @media (max-width: 860px) {
-  .values { grid-template-columns: minmax(0, 1fr); }
+  .values, .values.three { grid-template-columns: minmax(0, 1fr); }
   .values li, .values li + li { padding: 1.3rem 0; border-left: 0; }
 }
 
