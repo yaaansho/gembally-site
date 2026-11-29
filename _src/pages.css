@@ -305,3 +305,4 @@ body::before { background: var(--navy); }
   .mission-band .wrap { padding-block: 3.4rem 2.2rem; }
   .mission-text br { display: none; }
 }
+.more-links { display: flex; flex-wrap: wrap; gap: .8rem 2rem; }
