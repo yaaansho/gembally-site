@@ -371,6 +371,7 @@ h1, h2, h3, .pullquote { word-break: auto-phrase; }
 .nb { display: inline-block; }
 @media (min-width: 700px) { .nb-wide { display: inline-block; } }
 .page-hero .lead { color: var(--muted); max-width: 46rem; font-size: .95rem; line-height: 1.85; word-break: auto-phrase; }
+.page-hero .lead.prose { gap: .2rem; }
 .crumb { font-size: var(--step--1); color: var(--muted); }
 .crumb a { color: var(--muted); }
 @media (max-width: 700px) { .page-hero .wrap { padding-block: 1.75rem 2rem; } .page-hero::before { right: -7rem; opacity: .7; } .page-hero::after { display: none; } }
@@ -589,7 +590,8 @@ h1, h2, h3, .pullquote { word-break: auto-phrase; }
 .cta-band .wrap { padding-block: 4.5rem; display: flex; flex-wrap: wrap; gap: 2rem 3rem; align-items: center; justify-content: space-between; }
 .cta-band h2 { font-size: var(--step-3); }
 .cta-band h2 .hl { background: linear-gradient(transparent 60%, color-mix(in srgb, var(--marker) 55%, transparent) 60%, color-mix(in srgb, var(--marker) 55%, transparent) 92%, transparent 92%); }
-.cta-band p { color: color-mix(in srgb, var(--band-ink) 80%, transparent); margin-top: .8rem; max-width: 30em; }
+.cta-band p { color: color-mix(in srgb, var(--band-ink) 80%, transparent); margin-top: .8rem; word-break: auto-phrase; }
+.cta-band p + p { margin-top: .2rem; }
 .cta-band .actions { display: flex; flex-wrap: wrap; gap: .8rem; }
 .cta-band .btn { background: var(--marker); border-color: var(--marker); color: #18213d; }
 .cta-band .btn.ghost { background: transparent; color: var(--band-ink); border-color: var(--band-ink); }
@@ -621,6 +623,16 @@ body::before { background: var(--navy); }
 .note-card > * { position: relative; z-index: 1; }
 .note-label { font-family: var(--font-latin); font-weight: 800; font-size: 1.1rem; letter-spacing: .04em; background: #fff; color: var(--ink); border-radius: 999px; padding: .2rem .9rem; width: fit-content; }
 .note-card h2 { font-size: var(--step-3); color: #fff; }
-.note-card p { color: rgba(255, 255, 255, .82); max-width: 36rem; }
+.note-card p { color: rgba(255, 255, 255, .82); }
 .note-go { display: inline-flex; gap: .5rem; align-items: center; font-weight: 700; background: var(--marker); color: var(--ink); border-radius: 999px; padding: .75rem 1.6rem; width: fit-content; margin-top: .4rem; }
 .note-go::after { content: "→"; font-family: var(--font-latin); }
+
+/* Mission band (top) */
+.mission-band { background: var(--paper); text-align: center; }
+.mission-band .wrap { display: grid; justify-items: center; gap: 1.2rem; padding-block: 5rem 3rem; }
+.mission-text { font-weight: 800; font-size: clamp(1.35rem, 2.8vw, 2rem); line-height: 1.75; color: var(--ink); word-break: auto-phrase; text-wrap: balance; max-width: 60rem; }
+.mission-band + .note-section { border-top: 0; padding-top: 0; }
+@media (max-width: 720px) {
+  .mission-band .wrap { padding-block: 3.4rem 2.2rem; }
+  .mission-text br { display: none; }
+}
